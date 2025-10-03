@@ -1,4 +1,4 @@
-from first_project.python_concepts.fundamentals.object_orientation.abstracts_methods_classes.CustomerAccount import \
+from python.python_concepts.fundamentals.object_orientation.abstracts_methods_classes.CustomerAccount import \
     CustomerAccount
 
 

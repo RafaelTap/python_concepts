@@ -1,10 +1,9 @@
-from first_project.python_exercise.exercise_4.Car import Car
+from python.python_exercise.exercise_4.Car import Car
 
-
-class Honda(Car):
+class WolksWagen(Car):
     def __init__(self, name):
-        self.name = name
-        self.ignition = False
+            self.name = name
+            self.ignition = False
 
     def move(self):
         self.ignition = True

@@ -1,4 +1,4 @@
-from first_project.python_exercise.exercise_3.Animal import Animal
+from python.python_exercise.exercise_3.Animal import Animal
 
 
 class Cow(Animal):

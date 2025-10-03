@@ -1,4 +1,4 @@
-from first_project.python_concepts.fundamentals.object_orientation.heritage_and_polymorphism_2.CustomerAccount import \
+from python.python_concepts.fundamentals.object_orientation.heritage_and_polymorphism_2.CustomerAccount import \
     CustomerAccount
 
 

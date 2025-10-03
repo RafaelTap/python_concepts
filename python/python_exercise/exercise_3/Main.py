@@ -1,6 +1,6 @@
-from first_project.python_exercise.exercise_3.Cow import Cow
-from first_project.python_exercise.exercise_3.Dog import Dog
-from first_project.python_exercise.exercise_3.Duck import Duck
+from python.python_exercise.exercise_3.Cow import Cow
+from python.python_exercise.exercise_3.Dog import Dog
+from python.python_exercise.exercise_3.Duck import Duck
 
 dog = Dog("ramires")
 cow = Cow("mimosa")

@@ -1,6 +1,6 @@
-from first_project.python_exercise.exercise_3.Animal import Animal
-from first_project.python_exercise.exercise_3.Flying import Flying
-from first_project.python_exercise.exercise_3.Swimmer import Swimmer
+from python.python_exercise.exercise_3.Animal import Animal
+from python.python_exercise.exercise_3.Flying import Flying
+from python.python_exercise.exercise_3.Swimmer import Swimmer
 
 
 class Duck(Animal, Flying, Swimmer):
